@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "activeSceneId": "main",
+  "scenes": [
+    {
+      "id": "main",
+      "name": "Main Scene",
+      "file": "scene-main-scene.json"
+    }
+  ],
+  "globalScriptFiles": []
+}

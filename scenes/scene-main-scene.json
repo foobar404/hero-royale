@@ -1,0 +1,95 @@
+{
+  "formatVersion": 3,
+  "dimension": "3d",
+  "id": "main",
+  "scriptFiles": [],
+  "worldEnvironment": {
+    "type": "world-environment",
+    "background": "#252936",
+    "slideTolerance": 0,
+    "cursor": {
+      "type": "none"
+    },
+    "lighting": {
+      "ambientColor": "#e5f4ff",
+      "ambientIntensity": 1.9
+    }
+  },
+  "physics": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ]
+  },
+  "camera": {
+    "position": [
+      0,
+      4,
+      8
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fieldOfView": 55
+  },
+  "entities": [
+    {
+      "id": "1c1c2b95-2b64-49a8-a9a6-3f4560b7f132",
+      "name": "Main Scene",
+      "isSceneRoot": true,
+      "groups": [],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group",
+      "billboard": false,
+      "billboardX": true,
+      "billboardY": true,
+      "billboardZ": true
+    },
+    {
+      "id": "2e3616a1-a5b4-464d-955e-e73484bfe565",
+      "name": "Camera",
+      "parentId": "1c1c2b95-2b64-49a8-a9a6-3f4560b7f132",
+      "groups": [],
+      "position": [
+        0,
+        4,
+        8
+      ],
+      "rotation": [
+        -0.4636476090008061,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "camera",
+      "projection": "perspective",
+      "active": true,
+      "orbitControls": false,
+      "fieldOfView": 55,
+      "orthographicSize": 10,
+      "nearClip": 0.1,
+      "farClip": 1000
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "formatVersion": 1,
+  "assets": [
+    {
+      "id": "caf30372-e255-44a5-b720-375cafde0e49",
+      "name": "castle 3d model",
+      "fileName": "castle 3d model.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "castle 3d model.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 26363576,
+      "importedAt": "2026-11-29T16:49:33.874Z"
+    },
+    {
+      "id": "e6b2910c-3967-4629-ae18-01e480893f57",
+      "name": "Cel-Shaded Fantasy Cityscape",
+      "fileName": "Cel-Shaded Fantasy Cityscape.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Cel-Shaded Fantasy Cityscape.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2723918,
+      "importedAt": "2026-11-29T16:49:33.884Z"
+    },
+    {
+      "id": "1d5e0fc2-bf49-47c7-aa90-a96390db68e7",
+      "name": "Cel-Shaded Fantasy Sky Asset Sheet",
+      "fileName": "Cel-Shaded Fantasy Sky Asset Sheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Cel-Shaded Fantasy Sky Asset Sheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2138970,
+      "importedAt": "2026-11-29T16:49:33.896Z"
+    },
+    {
+      "id": "1d0e77b9-b9a0-4964-95ba-e47938d307e7",
+      "name": "citrus_orchard_puresky",
+      "fileName": "citrus_orchard_puresky.webp",
+      "fileStorage": "flat",
+      "fileNames": [
+        "citrus_orchard_puresky.webp"
+      ],
+      "kind": "texture",
+      "sizeBytes": 99220,
+      "importedAt": "2026-11-29T16:49:33.903Z"
+    },
+    {
+      "id": "cda43f16-4a12-43d1-bb96-3629f41320ce",
+      "name": "Comic Hero Battle in Ruined City",
+      "fileName": "Comic Hero Battle in Ruined City.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Comic Hero Battle in Ruined City.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2481993,
+      "importedAt": "2026-11-29T16:49:33.914Z"
+    },
+    {
+      "id": "294e1f4c-bb53-4c52-87ef-d67567a8f225",
+      "name": "Comic-Style Attack Hit Effects Spritesheet",
+      "fileName": "Comic-Style Attack Hit Effects Spritesheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Comic-Style Attack Hit Effects Spritesheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2274573,
+      "importedAt": "2026-11-29T16:49:33.924Z"
+    },
+    {
+      "id": "f5b5b9d0-1fbc-4bfb-ab58-c21003a675fe",
+      "name": "env 1-2",
+      "fileName": "env 1-2.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "env 1-2.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 16600176,
+      "importedAt": "2026-11-29T16:49:33.968Z"
+    },
+    {
+      "id": "8bbc2b19-577e-4424-a1d5-f3aabff69ea6",
+      "name": "env 2-1",
+      "fileName": "env 2-1.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "env 2-1.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 20361848,
+      "importedAt": "2026-11-29T16:49:34.015Z"
+    },
+    {
+      "id": "57b54d77-b7c0-4792-ad43-35038412ef7f",
+      "name": "fantasy game asset",
+      "fileName": "fantasy game asset.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "fantasy game asset.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 16984696,
+      "importedAt": "2026-11-29T16:49:34.056Z"
+    },
+    {
+      "id": "b61c659a-3f24-4548-9871-e8e968b22cc8",
+      "name": "fantasy game assets 3d model",
+      "fileName": "fantasy game assets 3d model.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "fantasy game assets 3d model.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 19425232,
+      "importedAt": "2026-11-29T16:49:34.099Z"
+    },
+    {
+      "id": "699da561-c1da-4d67-8711-f32d2d090a13",
+      "name": "floating island 3d model (1)",
+      "fileName": "floating island 3d model (1).glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "floating island 3d model (1).glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 14377276,
+      "importedAt": "2026-11-29T16:49:34.135Z"
+    },
+    {
+      "id": "b9305e94-77f7-4bc1-b5cb-4547c971d24a",
+      "name": "floating island 3d model",
+      "fileName": "floating island 3d model.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "floating island 3d model.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 22445572,
+      "importedAt": "2026-11-29T16:49:34.184Z"
+    },
+    {
+      "id": "6bc5d8a8-70bc-4017-84d4-3b6249de0933",
+      "name": "Glossy Cartoon Game UI Asset Kit",
+      "fileName": "Glossy Cartoon Game UI Asset Kit.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Glossy Cartoon Game UI Asset Kit.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1954019,
+      "importedAt": "2026-11-29T16:49:34.194Z"
+    },
+    {
+      "id": "167e20ee-a0a4-400b-8d98-ea2378387b88",
+      "name": "Male Hero",
+      "fileName": "Male Hero.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Male Hero.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 5372792,
+      "importedAt": "2026-11-29T16:49:34.216Z"
+    },
+    {
+      "id": "d03ea20f-a859-4f6d-87ad-dabd9a016288",
+      "name": "micha",
+      "fileName": "micha.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "micha.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 2252008,
+      "importedAt": "2026-11-29T16:49:34.233Z"
+    },
+    {
+      "id": "87254eae-31f8-42f8-b67e-52a83a72d03d",
+      "name": "Neon Game VFX Sprite Sheet",
+      "fileName": "Neon Game VFX Sprite Sheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Neon Game VFX Sprite Sheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2323731,
+      "importedAt": "2026-11-29T16:49:34.243Z"
+    },
+    {
+      "id": "3c6f01ac-5366-4fc6-9036-ffb5e2db52e4",
+      "name": "Neon Healing Effects Spritesheet",
+      "fileName": "Neon Healing Effects Spritesheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Neon Healing Effects Spritesheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2447428,
+      "importedAt": "2026-11-29T16:49:34.252Z"
+    },
+    {
+      "id": "dcecd49d-dce1-4899-a420-af675f049c7f",
+      "name": "Pastel Cartoon Cloud Sprite Sheet",
+      "fileName": "Pastel Cartoon Cloud Sprite Sheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Pastel Cartoon Cloud Sprite Sheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2272656,
+      "importedAt": "2026-11-29T16:49:34.261Z"
+    },
+    {
+      "id": "43dd7e98-4734-40f5-830e-543e166260cb",
+      "name": "skybox_daylight_4096x2048-upscaled-2x",
+      "fileName": "skybox_daylight_4096x2048-upscaled-2x.webp",
+      "fileStorage": "flat",
+      "fileNames": [
+        "skybox_daylight_4096x2048-upscaled-2x.webp"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1077074,
+      "importedAt": "2026-11-29T16:49:34.270Z"
+    },
+    {
+      "id": "ee73c436-db58-4731-973f-01aa9d439a57",
+      "name": "Skyward Isles Fantasy Map Showcase (1)",
+      "fileName": "Skyward Isles Fantasy Map Showcase (1).png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Skyward Isles Fantasy Map Showcase (1).png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 3175218,
+      "importedAt": "2026-11-29T16:49:34.281Z"
+    },
+    {
+      "id": "7710a7fe-acd6-4f78-b7b1-6b42b644781a",
+      "name": "Skyward Isles Fantasy Map Showcase",
+      "fileName": "Skyward Isles Fantasy Map Showcase.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Skyward Isles Fantasy Map Showcase.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 3175218,
+      "importedAt": "2026-11-29T16:49:34.296Z"
+    },
+    {
+      "id": "cf04acbc-57f1-4dbb-baca-ef73a87046f2",
+      "name": "Skyward Isles_ Celestial Portal Realm",
+      "fileName": "Skyward Isles_ Celestial Portal Realm.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Skyward Isles_ Celestial Portal Realm.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2775187,
+      "importedAt": "2026-11-29T16:49:34.310Z"
+    },
+    {
+      "id": "084809d5-b15d-4a29-971a-eae5761e8dde",
+      "name": "Vanguard City_ Heroic Stormfront",
+      "fileName": "Vanguard City_ Heroic Stormfront.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vanguard City_ Heroic Stormfront.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 3023500,
+      "importedAt": "2026-11-29T16:49:34.321Z"
+    },
+    {
+      "id": "89f962a1-c944-47cb-b5ac-f068ed765287",
+      "name": "Vanguard City_ Panoramic Skyline Adventure",
+      "fileName": "Vanguard City_ Panoramic Skyline Adventure.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vanguard City_ Panoramic Skyline Adventure.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2890718,
+      "importedAt": "2026-11-29T16:49:34.332Z"
+    },
+    {
+      "id": "2aa8fa8c-a628-4fa5-aef3-d5d8c7747cf9",
+      "name": "Vanguard Legends_ Comic Game UI Showcase",
+      "fileName": "Vanguard Legends_ Comic Game UI Showcase.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vanguard Legends_ Comic Game UI Showcase.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2829501,
+      "importedAt": "2026-11-29T16:49:34.343Z"
+    },
+    {
+      "id": "81777614-5371-4c4b-a354-e03eb0e599a5",
+      "name": "Vibrant Heroes_ Ruins, Combat, and Adventure",
+      "fileName": "Vibrant Heroes_ Ruins, Combat, and Adventure.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vibrant Heroes_ Ruins, Combat, and Adventure.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 3425358,
+      "importedAt": "2026-11-29T16:49:34.353Z"
+    },
+    {
+      "id": "91bdadef-c663-4e52-beb1-3c73c4f207eb",
+      "name": "Vivid Red Damage VFX Spritesheet",
+      "fileName": "Vivid Red Damage VFX Spritesheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vivid Red Damage VFX Spritesheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2145734,
+      "importedAt": "2026-11-29T16:49:34.363Z"
+    },
+    {
+      "id": "23a206a6-29fa-4de8-9af5-88f91d9a76c8",
+      "name": "Women Hero",
+      "fileName": "Women Hero.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Women Hero.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 3904008,
+      "importedAt": "2026-11-29T16:49:34.412Z"
+    }
+  ]
+}
